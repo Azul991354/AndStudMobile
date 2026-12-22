@@ -1,4 +1,4 @@
-# AndStudMobile (Unofficial)
+# AndStudMobile
 
 **An unofficial Android Studio adaptation for Android devices.**
 
